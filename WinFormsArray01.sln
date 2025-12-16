@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFormsArray01", "WinFormsArray01\WinFormsArray01.csproj", "{340EADE3-7CA6-4ED8-8A8E-1B258814B17F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{340EADE3-7CA6-4ED8-8A8E-1B258814B17F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{340EADE3-7CA6-4ED8-8A8E-1B258814B17F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{340EADE3-7CA6-4ED8-8A8E-1B258814B17F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{340EADE3-7CA6-4ED8-8A8E-1B258814B17F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {92F91DDD-244F-4213-AD53-FC2466679105}
+	EndGlobalSection
+EndGlobal
